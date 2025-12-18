@@ -10,5 +10,5 @@ Program kasir sederhana menggunakan Python.
 
 ## Cara Menjalankan
 ```bash
-kasir_susu.py
+kasir susu.py
 ```
